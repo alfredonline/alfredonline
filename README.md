@@ -10,7 +10,6 @@ I care about shipping software that is practical, intuitive and genuinely useful
 
 ### Currently
 
-- Building and improving products at **AureyaTech**
 - Developing **Lingjo**, a language-learning platform
 - Building **LinguaTrackr**, a tool for tracking long-term language-learning progress
 - Exploring new product ideas and solving interesting engineering problems
